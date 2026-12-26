@@ -1,0 +1,35 @@
+SUPRIYA TULAJANAWAR — GRAPHIC DESIGN PORTFOLIO
+
+PUBLISH IT PUBLICLY WITH GITHUB PAGES (FREE)
+
+A. Download and unzip this folder on your computer.
+B. Open https://github.com and sign in to your account: supriya-codes17
+C. Create a NEW repository:
+   Repository name: supriya-codes17.github.io
+   Visibility: PUBLIC
+   Tick "Add a README file" if you wish, then Create repository.
+   (If that exact repository already exists in your account, open it instead.)
+D. Upload the website:
+   - In the repository, click Add file > Upload files.
+   - Open the unzipped portfolio folder on your computer.
+   - Drag index.html into the GitHub upload area.
+   - Scroll down and click Commit changes.
+   - Make sure index.html is in the repository's main/root page, not inside another folder.
+E. Turn on GitHub Pages:
+   - Open repository Settings.
+   - Select Pages from the left menu.
+   - Under "Build and deployment", choose "Deploy from a branch".
+   - Branch: main; Folder: /(root); click Save.
+F. Wait a few minutes, then open:
+   https://supriya-codes17.github.io/
+
+MAKE IT YOUR OWN BEFORE APPLYING
+- The six gallery cards are starter concept layouts. Replace them with your own original Canva/Photoshop designs before presenting them as your work.
+- You can edit the text and contact details by opening index.html in a text editor.
+- The email and social links currently use details supplied for the portfolio.
+
+ADD TO YOUR RESUME
+Portfolio: https://supriya-codes17.github.io/
+
+PUBLIC VISIBILITY
+A public GitHub repository and enabled GitHub Pages site can be viewed by anyone with the link. Do not upload private details or confidential work.
